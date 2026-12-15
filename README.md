@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0084-largest-rectangle-in-histogram) |
 | [0234-palindrome-linked-list](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0856-score-of-parentheses) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0063-unique-paths-ii) |
+| [0084-largest-rectangle-in-histogram](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0084-largest-rectangle-in-histogram) |
 | [0120-triangle](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0120-triangle) |
 | [0135-candy](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0179-largest-number) |
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0084-largest-rectangle-in-histogram) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Queue
 |  |
@@ -363,5 +366,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
