@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0179-largest-number) |
 | [0213-house-robber-ii](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0213-house-robber-ii) |
+| [0239-sliding-window-maximum](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0239-sliding-window-maximum) |
 | [0303-range-sum-query-immutable](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0303-range-sum-query-immutable) |
 | [0416-partition-equal-subset-sum](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0435-non-overlapping-intervals) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0239-sliding-window-maximum) |
 | [1882-process-tasks-using-servers](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/1882-process-tasks-using-servers) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
@@ -327,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0239-sliding-window-maximum) |
 | [2747-count-zero-request-servers](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/2747-count-zero-request-servers) |
 | [3364-minimum-positive-sum-subarray](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/3364-minimum-positive-sum-subarray) |
 ## Concurrency
@@ -346,4 +349,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0042-trapping-rain-water) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
