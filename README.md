@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0856-score-of-parentheses) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0062-unique-paths) |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0056-merge-intervals) |
@@ -205,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0042-trapping-rain-water](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0142-linked-list-cycle-ii) |
@@ -338,4 +342,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0303-range-sum-query-immutable) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
