@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3163-string-compression-iii](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/3163-string-compression-iii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Stack
 |  |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Binary Search
 |  |
@@ -200,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/2747-count-zero-request-servers) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -305,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0160-intersection-of-two-linked-lists) |
 | [2747-count-zero-request-servers](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/2747-count-zero-request-servers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -372,4 +376,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0239-sliding-window-maximum) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
