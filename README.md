@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0179-largest-number) |
 | [0213-house-robber-ii](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0213-house-robber-ii) |
 | [0239-sliding-window-maximum](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0239-sliding-window-maximum) |
+| [0283-move-zeroes](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0303-range-sum-query-immutable) |
 | [0416-partition-equal-subset-sum](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0435-non-overlapping-intervals) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0283-move-zeroes) |
 | [0443-string-compression](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/pranaybansal19/LeetCode-Logs/tree/master/0876-middle-of-the-linked-list) |
